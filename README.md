@@ -106,21 +106,10 @@ Built a Python-based statistical calculator to compute descriptive statistics an
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=darw-iesh&show_icons=true&count_private=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darw-iesh&layout=compact" alt="Top Languages" />
-</p>
-
----
 
 ## 🤝 Connect With Me
 
-* LinkedIn: [www.linkedin.com/in/mohammed-yasser-darwiesh](http://www.linkedin.com/in/mohammed-yasser-darwiesh)
+* LinkedIn: [www.linkedin.com/in/mohammed-yasser-darwiesh](https://www.linkedin.com/in/mohammed-yasser-darwiesh-31b82629a/)
 * GitHub: github.com/darw-iesh
 
 ---
