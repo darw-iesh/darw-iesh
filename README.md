@@ -1,59 +1,89 @@
-# Hello, geeks! 👋
+# Hi there, I'm Mohammed Yasser Darwiesh 👋
 
-I am _Garima Singh_. I have strong media and communication professional with a Bachelor of Technology focused in Computer Science and engineering from _National Institute of Technology, Patna_. I am an experienced developer skilled in C++, Java, Android Development, Full Stack Development, Machine learning, MERN, Javascript and its frameworks. My activities are much beyond my stream of education. ⚡ I am involved in a lot of *organizational works* in college related to clubs, hackathons, fests and workshops and helped in building many communities from scratch.
+## 🚀 About Me
 
-### 😄 Pronouns
-She/Her
+I'm a **Data Science Enthusiast** passionate about transforming data into meaningful insights and building data-driven solutions. I enjoy working with data analysis, machine learning, and problem-solving using Python and SQL.
 
-### 🌱 What do I do and What have I done? 
+🎓 Constantly learning and expanding my skills in Data Science, Machine Learning, and Data Engineering.
 
-- Mentor at OpenMined and Ex-Mentor at AnitaB Organisation for Open Source Hack 2020
-- Recipient of Twitter #DevelopHer India 2020 Scholarship, Bertelsmann Scholarship 2020 and Machine learning Scholarship, Microsoft Azure by Udacity 
-- Mentor and Project Admin at Kharagpur Winter of Code, IIT Kharagpur 2020-21, NJACK Winter of Code, IIT Patna 2020-21, Script Winter of Code 2021, Student Code-in 2020, Build with LetsUpgrade 2020, Contributors's Hack Hackin Codes 2020. 
-- Core Team Member at Developer Student Club, NIT Patna and Hackslash Mozilla Campus Club
-- Alexa Student Influencer 2020 and Chapter Lead at Alexa Dev Hub
-- Current Intern at GeeksForGeeks and Past Full Stack Development Intern at Dataly Services 
-- Course Curator at Uaceit- Ace at your pace and Mission Advocate at Widhya Technologies
-- Global Ambassador at WomenTech Network, Auth0, Girls who Code and GirlUp Foundation
+💡 I believe in continuous improvement, knowledge sharing, and building projects that solve real-world problems.
 
+---
 
-### ⚡ One line that describes me best? 
-An ambitious girl who loves to cook fries, day dream at nights and sometime codes too.😉😉
+## 🛠️ Technical Skills
 
-### 📫 How to reach me?
-- [Twitter](https://twitter.com/garingh128) 
-- [LinkedIn](https://www.linkedin.com/in/garima-singh-34042a177/) 
-- [My personal portfolio](http://garimasingh.me) 
-- My personal blog- [Garima Codes](https://garimasingh.netlify.app/)
-- [Medium](https://medium.com/@garingh128)
-- [Sourcerer](https://sourcerer.io/garimasingh128)
+### Programming & Data Analysis
 
-You can ask me anything (within reason). I am looking forward to absorb knowledge🧠,gain experience 🏭, collaborate🤝 and build amazing products 🏭for the world🌍!
+* Python
+* SQL
+* Data Structures & Algorithms
 
+### Python Libraries
 
-<p align="center"> 
-  Visitors count<br>
-  <img src="https://profile-counter.glitch.me/garimasingh128/count.svg" />
+* Pandas
+* NumPy
+* Matplotlib
+* Scikit-learn
+
+### Databases
+
+* MySQL
+* PostgreSQL
+* Microsoft SQL Server
+
+### Data Science & Machine Learning
+
+* Data Cleaning & Preprocessing
+* Exploratory Data Analysis (EDA)
+* Data Visualization
+* Statistical Analysis
+* Machine Learning
+
+### Tools & Technologies
+
+* Git & GitHub
+* Jupyter Notebook
+* VS Code
+* Excel
+
+---
+
+## 📊 Areas of Interest
+
+* Data Science
+* Machine Learning
+* Data Analytics
+* Business Intelligence
+* Data Engineering
+
+---
+
+## 🌱 Currently Learning
+
+* Advanced Machine Learning
+* Data Engineering Concepts
+* Cloud Technologies for Data
+* MLOps Fundamentals
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true" alt="GitHub Stats" />
 </p>
 
-<img src="stats.gif" width="90%"><br/><br/>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact" alt="Top Languages" />
+</p>
 
-***
+---
 
+## 🤝 Connect With Me
 
+* LinkedIn: [www.linkedin.com/in/mohammed-yasser-darwiesh](http://www.linkedin.com/in/mohammed-yasser-darwiesh)
+* Email: [your-email@example.com](mailto:your-email@example.com)
 
-<!--
-**garimasingh128/garimasingh128** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
+⭐ Feel free to explore my repositories and connect with me. I'm always open to learning, collaborating, and contributing to exciting data projects.
